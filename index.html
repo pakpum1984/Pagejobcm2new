@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="เว็บไซต์ประชาสัมพันธ์ข่าวสารและตำแหน่งงานของแผนก HR บริษัท Cm2">
+    <meta name="keywords" content="HR, ตำแหน่งงาน, รับสมัครงาน, Cm2">
+    <meta name="author" content="นาย ภาคภูมิ เรือนมูล">
+    <title>HR Support - ประชาสัมพันธ์</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Sarabun:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="https://themewagon.github.io/jobest/v1.0.0/assets/img/illustrations/jobs.png">
+    
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #1a73e8;
+            --secondary-color: #0d47a1;
+            --accent-color: #34a853;
+            --warning-color: #fbbc05;
+            --danger-color: #ea4335;
+            --light-bg: #f8f9fa;
+            --dark-text: #202124;
+            --light-text: #5f6368;
+            --border-radius: 12px;
+            --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Prompt', 'Sarabun', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: var(--light-bg);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Prompt', sans-serif;
+            font-weight: 600;
+        }
+        
+        /* Header & Navigation */
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .navbar-brand img {
+            height: 50px;
+            transition: var(--transition);
+        }
+        
+        .navbar-brand:hover img {
+            transform: scale(1.05);
+        }
+        
+        .nav-link {
+            font-weight: 500;
+            margin: 0 5px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+        
+        .nav-link:hover {
+            background-color: rgba(26, 115, 232, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(26, 115, 232, 0.9) 0%, rgba(13, 71, 161, 0.9) 100%);
+            color: white;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80') center/cover no-repeat;
+            opacity: 0.15;
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+        }
+        
+        .hero-subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 700px;
+        }
+        
+        .hero-btn {
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .hero-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* Job Statistics */
+        .stats-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .stat-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            height: 100%;
+            border-top: 5px solid var(--primary-color);
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-card.daily {
+            border-top-color: #1a73e8;
+        }
+        
+        .stat-card.monthly {
+            border-top-color: #34a853;
+        }
+        
+        .stat-card.disabled {
+            border-top-color: #fbbc05;
+        }
+        
+        .stat-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .stat-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .stat-subtitle {
+            color: var(--light-text);
+            font-size: 1rem;
+        }
+        
+        /* Job Filter */
+        .filter-section {
+            background-color: #f0f7ff;
+            padding: 40px 0;
+            border-radius: 0 0 var(--border-radius) var(--border-radius);
+        }
+        
+        .filter-btn {
+            margin: 5px;
+            border-radius: 50px;
+            padding: 8px 20px;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .filter-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+            box-shadow: 0 5px 15px rgba(26, 115, 232, 0.3);
+        }
+        
+        /* Job Cards */
+        .job-section {
+            padding: 80px 0;
+        }
+        
+        .job-card {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            height: 100%;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--primary-color);
+        }
+        
+        .job-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+        
+        .job-card.daily {
+            border-left-color: #1a73e8;
+        }
+        
+        .job-card.monthly {
+            border-left-color: #34a853;
+        }
+        
+        .job-card.disabled {
+            border-left-color: #fbbc05;
+        }
+        
+        .job-header {
+            padding: 25px 25px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .job-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: var(--dark-text);
+        }
+        
+        .job-department {
+            color: var(--primary-color);
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        
+        .job-body {
+            padding: 20px 25px;
+        }
+        
+        .job-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        
+        .job-detail i {
+            width: 24px;
+            color: var(--primary-color);
+            margin-right: 10px;
+        }
+        
+        .job-footer {
+            padding: 15px 25px;
+            background-color: #f9f9f9;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .job-status {
+            font-weight: 600;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+        }
+        
+        .job-status.open {
+            background-color: rgba(52, 168, 83, 0.15);
+            color: #2e7d32;
+        }
+        
+        .job-status.urgent {
+            background-color: rgba(234, 67, 53, 0.15);
+            color: #c62828;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        
+        /* Requirements Section */
+        .requirements-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f0f7ff 0%, #e3f2fd 100%);
+        }
+        
+        .requirement-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 30px;
+            height: 100%;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .requirement-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-logo {
+            height: 60px;
+            margin-bottom: 20px;
+        }
+        
+        .footer-title {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--accent-color);
+        }
+        
+        .footer-bottom {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+        }
+        
+        /* Cookie Consent */
+        .cookie-consent {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            left: 20px;
+            max-width: 400px;
+            background: white;
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            z-index: 9999;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.5s ease;
+        }
+        
+        .cookie-consent.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        
+        /* Loading Spinner */
+        .spinner-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 300px;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .job-card {
+                margin-bottom: 20px;
+            }
+        }
+        
+        /* Scroll to top button */
+        .scroll-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            z-index: 999;
+            box-shadow: 0 5px 15px rgba(26, 115, 232, 0.4);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .scroll-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .scroll-to-top:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://img2.pic.in.th/pic/__3_-removebg-preview4509f075d941dc45.png" alt="HR Logo">
+                <div class="ms-2">
+                    <span class="text-primary fw-bold">HR</span>
+                    <span class="text-warning fw-bold">ประชาสัมพันธ์</span>
+                </div>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#job-stats">สถิติงาน</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jobs">ตำแหน่งงาน</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#requirements">เอกสารและสวัสดิการ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">ติดต่อเรา</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 hero-content" data-aos="fade-up">
+                    <h1 class="hero-title">บริษัท เชียงใหม่โฟรเซ่นฟูดส์ จำกัด (มหาชน)</h1>
+                    <p class="hero-subtitle">
+                        ขอน้อมรำลึกในพระมหากรุณาธิคุณอย่างหาที่สุดมิได้
+                        และขอแสดงความอาลัยอย่างสุดซึ้ง
+                        ต่อการสวรรคตของ
+                        สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง
+                        ด้วยเกล้าด้วยกระหม่อมขอเดชะ
+                        ข้าพระพุทธเจ้า คณะกรรมการ ผู้บริหาร และพนักงาน
+                        บริษัท เชียงใหม่โฟรเซ่นฟูดส์ จำกัด (มหาชน)
+                    </p>
+                    <p class="hero-subtitle">
+                        ท่านสามารถดูประกาศรับสมัครพนักงานและข่าวสารของแผนก HR ผ่านเว็บไซต์นี้ได้เลย
+                    </p>
+                    <a href="#jobs" class="btn btn-light hero-btn">
+                        <i class="fas fa-briefcase me-2"></i>ดูตำแหน่งงานทั้งหมด
+                    </a>
+                </div>
+                <div class="col-lg-4 d-none d-lg-block" data-aos="fade-left">
+                    <div class="text-center">
+                        <img src="https://img5.pic.in.th/file/secure-sv1/job-illustration.png" alt="Job Illustration" class="img-fluid" style="max-height: 400px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Job Statistics -->
+    <section id="job-stats" class="stats-section">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h2 class="display-5 fw-bold mb-3">ตำแหน่งงานที่เปิดรับสมัคร</h2>
+                    <p class="lead text-muted">ค้นหาตำแหน่งงานที่เหมาะสมกับคุณจากทั้งหมด <span id="total-jobs" class="text-primary fw-bold">0</span> ตำแหน่ง</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Daily Jobs -->
+                <div class="col-md-4 mb-4" data-aos="fade-up">
+                    <div class="stat-card daily" onclick="filterJobs('daily')" style="cursor: pointer;">
+                        <div class="stat-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <div class="stat-number" id="daily-count">0</div>
+                        <div class="stat-title">พนักงานรายวัน</div>
+                        <div class="stat-subtitle">
+                            <span id="daily-positions">0 ตำแหน่ง</span> • <span id="daily-positions-count">0 อัตรา</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-primary">คลิกเพื่อดูรายละเอียด</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Monthly Jobs -->
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-card monthly" onclick="filterJobs('monthly')" style="cursor: pointer;">
+                        <div class="stat-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="stat-number" id="monthly-count">0</div>
+                        <div class="stat-title">พนักงานรายเดือน</div>
+                        <div class="stat-subtitle">
+                            <span id="monthly-positions">0 ตำแหน่ง</span> • <span id="monthly-positions-count">0 อัตรา</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-success">คลิกเพื่อดูรายละเอียด</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Disabled Jobs -->
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-card disabled" onclick="filterJobs('disabled')" style="cursor: pointer;">
+                        <div class="stat-icon">
+                            <i class="fas fa-wheelchair"></i>
+                        </div>
+                        <div class="stat-number" id="disabled-count">0</div>
+                        <div class="stat-title">พนักงานรายวัน (คนพิการ)</div>
+                        <div class="stat-subtitle">
+                            <span id="disabled-positions">0 ตำแหน่ง</span> • <span id="disabled-positions-count">0 อัตรา</span>
+                        </div>
+                        <div class="mt-3">
+                            <span class="badge bg-warning">คลิกเพื่อดูรายละเอียด</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <p class="text-danger fw-bold">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        **ทุกตำแหน่ง ต้องมีสุขภาพแข็งแรง ไม่มีโรคประจำตัว และสายตาไม่บอดสี**
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Job Filter -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h4 class="fw-bold mb-4 text-center">กรองตำแหน่งงาน</h4>
+                    <div class="d-flex flex-wrap justify-content-center">
+                        <button class="btn btn-outline-primary filter-btn active" data-filter="all">ทั้งหมด</button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="daily">พนักงานรายวัน</button>
+                        <button class="btn btn-outline-success filter-btn" data-filter="monthly">พนักงานรายเดือน</button>
+                        <button class="btn btn-outline-warning filter-btn" data-filter="disabled">คนพิการ</button>
+                        <button class="btn btn-outline-danger filter-btn" data-filter="urgent">ด่วน!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Job Listings -->
+    <section id="jobs" class="job-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="display-6 fw-bold text-center">ตำแหน่งงานว่างทั้งหมด</h2>
+                    <p class="text-center text-muted">เลือกตำแหน่งงานที่คุณสนใจเพื่อดูรายละเอียด</p>
+                </div>
+            </div>
+            
+            <!-- Loading Spinner -->
+            <div id="job-loading" class="spinner-container">
+                <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                    <span class="visually-hidden">กำลังโหลดข้อมูล...</span>
+                </div>
+                <p class="mt-3 ms-3">กำลังโหลดข้อมูลตำแหน่งงาน...</p>
+            </div>
+            
+            <!-- Job Cards Container -->
+            <div id="job-container" class="row" style="display: none;">
+                <!-- Job cards will be inserted here dynamically -->
+            </div>
+            
+            <!-- No Jobs Message -->
+            <div id="no-jobs" class="text-center" style="display: none;">
+                <div class="alert alert-info">
+                    <h4 class="alert-heading">ไม่มีตำแหน่งงานว่างในขณะนี้</h4>
+                    <p>กรุณาติดตามข่าวสารในครั้งต่อไป หรือติดต่อแผนก HR เพื่อสอบถามข้อมูลเพิ่มเติม</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Requirements and Benefits -->
+    <section id="requirements" class="requirements-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12">
+                    <h2 class="display-6 fw-bold text-center">เอกสารประกอบการสมัครงานและสวัสดิการ</h2>
+                </div>
+            </div>
+            
+            <div class="row">
+                <!-- Documents -->
+                <div class="col-lg-6 mb-4" data-aos="fade-right">
+                    <div class="requirement-card">
+                        <div class="requirement-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h4 class="fw-bold mb-4">เอกสารประกอบการสมัครงาน</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> สำเนาทะเบียนบ้าน 2 ฉบับ</li>
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> สำเนาบัตรประจำตัวประชาชน 2 ฉบับ</li>
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> ใบรับรองแพทย์</li>
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> รูปถ่าย 1 ใบ</li>
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> สำเนาทะเบียนสมรส/ทะเบียนหย่า</li>
+                            <li class="mb-3"><i class="fas fa-check-circle text-success me-2"></i> สำเนาเปลี่ยนชื่อ-นามสกุล/เปลี่ยนคำนำหน้านาม</li>
+                        </ul>
+                        <div class="alert alert-warning mt-4">
+                            <strong>หมายเหตุ:</strong> กรณีสมัครตำแหน่งพนักงานรายเดือน สามารถส่งเอกสารเป็นไฟล์ PDF มาทาง email: aporn@cmfrozen.com<br><br>
+                            <strong>ตำแหน่งเจ้าหน้าที่ส่งเสริม</strong> ต้องมีใบอนุญาตขับขี่และรถจักรยานยนต์เป็นของตนเอง
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Benefits -->
+                <div class="col-lg-6 mb-4" data-aos="fade-left">
+                    <div class="requirement-card">
+                        <div class="requirement-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h4 class="fw-bold mb-4">สวัสดิการ</h4>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ข้าวฟรี</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ชุดยูนิฟอร์ม</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ประกันสังคม</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ตรวจสุขภาพประจำปี</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <ul class="list-unstyled">
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ประกันชีวิตกลุ่ม</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> ค่าโอที, ค่ากะดึก</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> กองทุนสำรองเลี้ยงชีพ</li>
+                                    <li class="mb-3"><i class="fas fa-check text-primary me-2"></i> และอื่นๆ</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="alert alert-info mt-4">
+                            <strong>เงื่อนไขเป็นไปตามประกาศที่บริษัทกำหนด</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <img src="https://img2.pic.in.th/pic/__3_-removebg-preview4509f075d941dc45.png" alt="HR Logo" class="footer-logo">
+                    <p class="mb-4">บริษัท เชียงใหม่โฟรเซ่นฟูดส์ จำกัด(มหาชน)<br>
+                    เว็บไซต์ประชาสัมพันธ์ข่าวสารและตำแหน่งงานของแผนก HR</p>
+                    <div class="d-flex">
+                        <a href="#" class="btn btn-outline-light btn-sm me-2">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm me-2">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h5 class="footer-title">ติดต่อสอบถามเพิ่มเติม</h5>
+                    <div class="footer-contact">
+                        <p class="mb-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                            299 หมู่ 14 ต.แม่แฝกใหม่ อ.สันทราย จ.เชียงใหม่ 50290
+                        </p>
+                        <p class="mb-3">
+                            <i class="fas fa-phone"></i>
+                            053-848088 ถึง 92 แผนกสรรหาและฝึกอบรม
+                        </p>
+                        <p class="mb-3">
+                            <i class="fas fa-envelope"></i>
+                            aporn@cmfrozen.com
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h5 class="footer-title">แผนที่บริษัท</h5>
+                    <div class="ratio ratio-16x9">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4486.973947706882!2d98.98361121315668!3d18.972060392411578!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30da17f30b966a69%3A0x899f59ad1f1cc97c!2z4Lia4Lij4Li04Lip4Lix4LiXIOC5gOC4iuC4teC4ouC4h-C5g-C4q-C4oeC5iOC5guC4n-C4o-C5gOC4i-C5iOC4meC4n-C4ueC4lOC4quC5jCDguIjguLPguIHguLHguJQgKOC4oeC4q-C4suC4iuC4mSk!5e0!3m2!1sth!2sth!4v1740409141639!5m2!1sth!2sth" 
+                            style="border:0; border-radius: 8px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="mb-0">
+                    &copy; 2025 เรียบเรียงโดย นาย ภาคภูมิ เรือนมูล HrSupport ที่ปรึกษา อ.ธีรพงศ์ พรหมวังค์ ไอทีcm1ร่วมกับไอทีcm2
+                </p>
+                <div id="visitor-count" class="mt-2" style="font-size: 0.9rem; opacity: 0.8;">
+                    กำลังโหลดจำนวนผู้เยี่ยมชม...
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Scroll to Top Button -->
+    <div class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    
+    <!-- Cookie Consent -->
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="d-flex justify-content-between align-items-start mb-3">
+            <h6 class="fw-bold mb-0">เว็บไซต์นี้ใช้คุกกี้</h6>
+            <button type="button" class="btn-close" id="closeCookieConsent"></button>
+        </div>
+        <p class="mb-3">เราใช้คุกกี้เพื่อเพิ่มประสิทธิภาพ และประสบการณ์ที่ดีในการใช้งานเว็บไซต์ คุณสามารถเลือกตั้งค่าความยินยอมการใช้คุกกี้ได้</p>
+        <div class="d-flex justify-content-between">
+            <button class="btn btn-sm btn-outline-secondary" id="cookieSettingsBtn">การตั้งค่าคุกกี้</button>
+            <button class="btn btn-sm btn-primary" id="acceptAllCookies">ยอมรับทั้งหมด</button>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS (Animate On Scroll) -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- js-cookie -->
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.5/dist/js.cookie.min.js"></script>
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+        
+        // Scroll to top button
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Job filtering system
+        let allJobs = [];
+        let filteredJobs = [];
+        
+        // Initialize filter buttons
+        document.querySelectorAll('.filter-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                document.querySelectorAll('.filter-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                // Filter jobs
+                const filter = this.getAttribute('data-filter');
+                filterJobs(filter);
+            });
+        });
+        
+        // Filter jobs function
+        function filterJobs(filter) {
+            if (!allJobs || allJobs.length === 0) return;
+            
+            if (filter === 'all') {
+                filteredJobs = allJobs;
+            } else if (filter === 'daily') {
+                filteredJobs = allJobs.filter(job => job.type === 'daily');
+            } else if (filter === 'monthly') {
+                filteredJobs = allJobs.filter(job => job.type === 'monthly');
+            } else if (filter === 'disabled') {
+                filteredJobs = allJobs.filter(job => job.type === 'disabled');
+            } else if (filter === 'urgent') {
+                filteredJobs = allJobs.filter(job => job.status === 'urgent');
+            }
+            
+            displayJobs(filteredJobs);
+            
+            // Update URL hash if filtering by job type
+            if (['daily', 'monthly', 'disabled'].includes(filter)) {
+                window.location.hash = filter === 'disabled' ? 'jobs' : filter;
+            }
+        }
+        
+        // Display jobs function
+        function displayJobs(jobs) {
+            const container = document.getElementById('job-container');
+            const noJobsMsg = document.getElementById('no-jobs');
+            
+            if (!jobs || jobs.length === 0) {
+                container.style.display = 'none';
+                noJobsMsg.style.display = 'block';
+                return;
+            }
+            
+            container.innerHTML = '';
+            noJobsMsg.style.display = 'none';
+            
+            jobs.forEach((job, index) => {
+                const jobCard = createJobCard(job, index + 1);
+                container.appendChild(jobCard);
+            });
+            
+            container.style.display = 'flex';
+        }
+        
+        // Create job card function
+        function createJobCard(job, count) {
+            const col = document.createElement('div');
+            col.className = 'col-lg-6 mb-4';
+            col.setAttribute('data-aos', 'fade-up');
+            col.setAttribute('data-aos-delay', (count % 2) * 100);
+            
+            // Determine card type and status class
+            let typeClass = '';
+            let typeText = '';
+            
+            if (job.type === 'daily') {
+                typeClass = 'daily';
+                typeText = 'รายวัน';
+            } else if (job.type === 'monthly') {
+                typeClass = 'monthly';
+                typeText = 'รายเดือน';
+            } else if (job.type === 'disabled') {
+                typeClass = 'disabled';
+                typeText = 'รายวัน (คนพิการ)';
+            }
+            
+            const statusClass = job.status === 'urgent' ? 'urgent' : 'open';
+            const statusText = job.status === 'urgent' ? 'เปิดรับสมัคร ด่วน!!!' : 'เปิดรับสมัคร';
+            
+            col.innerHTML = `
+                <div class="job-card ${typeClass}">
+                    <div class="job-header">
+                        <h3 class="job-title">${job.title}</h3>
+                        <p class="job-department">
+                            <i class="fas fa-building me-1"></i> ${job.department}
+                        </p>
+                        <div class="mt-2">
+                            <span class="badge bg-secondary me-2">ตำแหน่งที่ ${count}</span>
+                            <span class="badge bg-light text-dark">${typeText}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="job-body">
+                        <div class="job-detail">
+                            <i class="fas fa-users"></i>
+                            <span>จำนวน: <strong>${job.positions} อัตรา</strong></span>
+                        </div>
+                        
+                        <div class="job-detail">
+                            <i class="fas fa-birthday-cake"></i>
+                            <span>อายุ: <strong>${job.age} ปีขึ้นไป</strong></span>
+                        </div>
+                        
+                        <div class="job-detail">
+                            <i class="fas fa-ruler-vertical"></i>
+                            <span>ส่วนสูง: <strong>${job.height}</strong></span>
+                        </div>
+                        
+                        <div class="job-detail">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>วุฒิการศึกษา: <strong>${job.education}</strong></span>
+                        </div>
+                        
+                        <div class="job-detail">
+                            <i class="fas fa-check-circle"></i>
+                            <span>คุณสมบัติ: ${job.qualifications}</span>
+                        </div>
+                        
+                        <div class="job-detail">
+                            <i class="fas fa-info-circle"></i>
+                            <span>ลักษณะงาน: ${job.description}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="job-footer">
+                        <div>
+                            <span class="job-status ${statusClass}">${statusText}</span>
+                        </div>
+                        <div class="text-end">
+                            <small class="text-muted">
+                                <i class="fas fa-calendar-alt me-1"></i>
+                                ${job.postedDate}
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            return col;
+        }
+        
+        // Update statistics function
+        function updateStatistics(jobs) {
+            const dailyJobs = jobs.filter(job => job.type === 'daily');
+            const monthlyJobs = jobs.filter(job => job.type === 'monthly');
+            const disabledJobs = jobs.filter(job => job.type === 'disabled');
+            
+            // Count positions
+            const dailyPositions = dailyJobs.reduce((sum, job) => sum + job.positions, 0);
+            const monthlyPositions = monthlyJobs.reduce((sum, job) => sum + job.positions, 0);
+            const disabledPositions = disabledJobs.reduce((sum, job) => sum + job.positions, 0);
+            
+            // Update UI
+            document.getElementById('daily-count').textContent = dailyJobs.length;
+            document.getElementById('monthly-count').textContent = monthlyJobs.length;
+            document.getElementById('disabled-count').textContent = disabledJobs.length;
+            
+            document.getElementById('daily-positions').textContent = `${dailyJobs.length} ตำแหน่ง`;
+            document.getElementById('monthly-positions').textContent = `${monthlyJobs.length} ตำแหน่ง`;
+            document.getElementById('disabled-positions').textContent = `${disabledJobs.length} ตำแหน่ง`;
+            
+            document.getElementById('daily-positions-count').textContent = `${dailyPositions} อัตรา`;
+            document.getElementById('monthly-positions-count').textContent = `${monthlyPositions} อัตรา`;
+            document.getElementById('disabled-positions-count').textContent = `${disabledPositions} อัตรา`;
+            
+            document.getElementById('total-jobs').textContent = jobs.length;
+        }
+        
+        // Fetch job data from Google Sheets
+        function fetchJobData() {
+            const googleScriptUrl = 'https://script.google.com/macros/s/AKfycbxybt1x6gYBVFrVvULpVG1CWdRkNZwjQIjET523G6I9YyYZn1R7egeKKjAhoZE2gdr6/exec';
+            
+            $.ajax({
+                url: googleScriptUrl,
+                dataType: 'json',
+                headers: {
+                    'Referer': window.location.href
+                },
+                success: function(response) {
+                    // Hide loading spinner
+                    document.getElementById('job-loading').style.display = 'none';
+                    
+                    // Process job data
+                    if (response.data && response.data.length > 0) {
+                        allJobs = response.data.map(row => {
+                            // Determine job type
+                            let type = 'daily';
+                            if (row['ตำแหน่ง'] === 'รายเดือน') type = 'monthly';
+                            if (row['ตำแหน่ง'] === 'รายวัน-คนพิการ') type = 'disabled';
+                            
+                            return {
+                                title: row['ตำแหน่งงาน'] || 'ไม่ระบุ',
+                                department: row['แผนก'] || 'ไม่ระบุ',
+                                positions: parseInt(row['จำนวน']) || 0,
+                                age: row['อายุ'] || 'ไม่ระบุ',
+                                height: row['ส่วนสูง'] || 'ไม่ระบุ',
+                                education: row['วุฒิการศึกษา'] || 'ไม่ระบุ',
+                                qualifications: row['คุณสมบัติ'] || 'ไม่ระบุ',
+                                description: row['อื่นๆ'] || 'ไม่ระบุ',
+                                status: row['สถานะ'] === 'เปิดรับสมัคร ด่วน!!!' ? 'urgent' : 'open',
+                                postedDate: formatDate(row['วันที่และเวลาที่ลงประกาศ']),
+                                type: type
+                            };
+                        });
+                        
+                        // Update statistics
+                        updateStatistics(allJobs);
+                        
+                        // Display all jobs initially
+                        filteredJobs = allJobs;
+                        displayJobs(allJobs);
+                        
+                        // Check if there's a hash in URL for filtering
+                        const hash = window.location.hash.substring(1);
+                        if (['daily', 'monthly', 'disabled'].includes(hash)) {
+                            const filterBtn = document.querySelector(`.filter-btn[data-filter="${hash}"]`);
+                            if (filterBtn) {
+                                filterBtn.click();
+                            }
+                        }
+                    } else {
+                        // No jobs available
+                        document.getElementById('job-container').style.display = 'none';
+                        document.getElementById('no-jobs').style.display = 'block';
+                    }
+                    
+                    // Update visitor count
+                    if (response.visitorCount) {
+                        document.getElementById('visitor-count').innerHTML = `
+                            <i class="fas fa-eye me-1"></i> ผู้เยี่ยมชม: ${response.visitorCount} คน
+                        `;
+                    }
+                },
+                error: function(xhr, status, error) {
+                    console.error('Error fetching job data:', error);
+                    document.getElementById('job-loading').innerHTML = `
+                        <div class="alert alert-danger">
+                            <h4 class="alert-heading">เกิดข้อผิดพลาด</h4>
+                            <p>ไม่สามารถโหลดข้อมูลตำแหน่งงานได้ในขณะนี้ กรุณาลองใหม่อีกครั้ง</p>
+                            <button class="btn btn-sm btn-outline-danger mt-2" onclick="fetchJobData()">ลองอีกครั้ง</button>
+                        </div>
+                    `;
+                }
+            });
+        }
+        
+        // Format date function
+        function formatDate(dateString) {
+            if (!dateString) return 'ไม่ระบุ';
+            
+            try {
+                const date = new Date(dateString);
+                if (isNaN(date.getTime())) return dateString;
+                
+                const day = date.getDate().toString().padStart(2, '0');
+                const month = (date.getMonth() + 1).toString().padStart(2, '0');
+                const year = date.getFullYear() + 543; // Convert to Buddhist year
+                
+                return `${day}/${month}/${year}`;
+            } catch (e) {
+                return dateString;
+            }
+        }
+        
+        // Cookie consent system
+        function setupCookieConsent() {
+            const cookieConsent = document.getElementById('cookieConsent');
+            const acceptBtn = document.getElementById('acceptAllCookies');
+            const closeBtn = document.getElementById('closeCookieConsent');
+            const settingsBtn = document.getElementById('cookieSettingsBtn');
+            
+            // Check if user has already accepted cookies
+            if (!Cookies.get('cookieConsent')) {
+                // Show cookie consent after a short delay
+                setTimeout(() => {
+                    cookieConsent.classList.add('show');
+                }, 1000);
+            }
+            
+            // Accept all cookies
+            acceptBtn.addEventListener('click', function() {
+                Cookies.set('cookieConsent', 'accepted', { expires: 365 });
+                cookieConsent.classList.remove('show');
+                
+                // Show confirmation
+                Swal.fire({
+                    icon: 'success',
+                    title: 'ยอมรับคุกกี้เรียบร้อย',
+                    text: 'การตั้งค่าคุกกี้ของคุณได้รับการบันทึกแล้ว',
+                    timer: 2000,
+                    showConfirmButton: false
+                });
+            });
+            
+            // Close cookie consent
+            closeBtn.addEventListener('click', function() {
+                cookieConsent.classList.remove('show');
+            });
+            
+            // Cookie settings
+            settingsBtn.addEventListener('click', function() {
+                Swal.fire({
+                    title: 'การตั้งค่าคุกกี้',
+                    html: `
+                        <div class="text-start">
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="essentialCookies" checked disabled>
+                                <label class="form-check-label" for="essentialCookies">
+                                    <strong>คุกกี้พื้นฐานที่จำเป็น</strong><br>
+                                    <small>คุกกี้เหล่านี้จำเป็นสำหรับการทำงานของเว็บไซต์</small>
+                                </label>
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="analyticsCookies" checked>
+                                <label class="form-check-label" for="analyticsCookies">
+                                    <strong>คุกกี้ในส่วนวิเคราะห์</strong><br>
+                                    <small>ช่วยให้เราปรับปรุงเว็บไซต์โดยการเก็บข้อมูลการใช้งาน</small>
+                                </label>
+                            </div>
+                            <div class="form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="marketingCookies">
+                                <label class="form-check-label" for="marketingCookies">
+                                    <strong>คุกกี้ในส่วนการตลาด</strong><br>
+                                    <small>ใช้เพื่อแสดงโฆษณาที่เหมาะสมกับคุณ</small>
+                                </label>
+                            </div>
+                        </div>
+                    `,
+                    showCancelButton: true,
+                    confirmButtonText: 'บันทึกการตั้งค่า',
+                    cancelButtonText: 'ยกเลิก',
+                    customClass: {
+                        confirmButton: 'btn btn-primary',
+                        cancelButton: 'btn btn-secondary'
+                    },
+                    preConfirm: () => {
+                        const analytics = document.getElementById('analyticsCookies').checked;
+                        const marketing = document.getElementById('marketingCookies').checked;
+                        
+                        Cookies.set('analyticsCookies', analytics, { expires: 365 });
+                        Cookies.set('marketingCookies', marketing, { expires: 365 });
+                        
+                        return { analytics, marketing };
+                    }
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        Swal.fire({
+                            icon: 'success',
+                            title: 'บันทึกการตั้งค่าเรียบร้อย',
+                            timer: 1500,
+                            showConfirmButton: false
+                        });
+                    }
+                });
+            });
+        }
+        
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Fetch job data
+            fetchJobData();
+            
+            // Setup cookie consent
+            setupCookieConsent();
+            
+            // Add animation to navbar on scroll
+            window.addEventListener('scroll', function() {
+                const navbar = document.querySelector('.navbar');
+                if (window.pageYOffset > 50) {
+                    navbar.classList.add('shadow');
+                    navbar.style.padding = '10px 0';
+                } else {
+                    navbar.classList.remove('shadow');
+                    navbar.style.padding = '15px 0';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
